@@ -1,0 +1,14 @@
+{
+    "files.associations": {
+        "export_appointment.h": "c",
+        "import_appointment.h": "c",
+        "ui_home.h": "c",
+        "store_appointment.h": "c",
+        "errno.h": "c",
+        "cerrno": "c",
+        "cstdio": "c",
+        "functional": "c",
+        "ioctl.h": "c",
+        "mman.h": "c"
+    }
+}

@@ -1,0 +1,682 @@
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/build/obj/lv_drivers/display/fbdev.o: \
+ lv_drivers/display/fbdev.c lv_drivers/display/fbdev.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lv_drv_conf.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lv_conf.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/lvgl.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/misc/lv_log.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/misc/../lv_conf_internal.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/misc/../lv_conf_kconfig.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lv_conf.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/misc/lv_types.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/misc/lv_timer.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/misc/../hal/lv_hal_tick.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/misc/../hal/../lv_conf_internal.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/misc/lv_math.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/misc/lv_mem.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/misc/lv_async.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/misc/lv_anim_timeline.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/misc/lv_anim.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/misc/lv_printf.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/lv_hal.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/lv_hal_disp.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/lv_hal.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/../draw/lv_draw.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/../draw/../lv_conf_internal.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/../draw/../misc/lv_style.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/../draw/../misc/../font/lv_font.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/../draw/../misc/../font/../lv_conf_internal.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/../draw/../misc/../font/lv_symbol_def.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/../draw/../misc/../font/../misc/lv_area.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/../draw/../misc/../font/../misc/../lv_conf_internal.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/../draw/../misc/lv_color.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/../draw/../misc/../lv_conf_internal.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/../draw/../misc/lv_assert.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/../draw/../misc/lv_log.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/../draw/../misc/lv_mem.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/../draw/../misc/lv_math.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/../draw/../misc/lv_types.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/../draw/../misc/lv_area.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/../draw/../misc/lv_anim.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/../draw/../misc/lv_txt.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/../draw/../misc/lv_printf.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/../draw/../misc/lv_bidi.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/../draw/../misc/lv_style_gen.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/../draw/../misc/lv_txt.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/../draw/lv_img_decoder.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/../draw/lv_img_buf.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/../draw/../misc/lv_color.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/../draw/../misc/lv_area.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/../draw/../misc/lv_fs.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/../draw/../misc/lv_types.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/../draw/lv_img_cache.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/../draw/lv_draw_rect.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/../draw/sw/lv_draw_sw_gradient.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/../draw/sw/../../misc/lv_color.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/../draw/sw/../../misc/lv_style.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/../draw/sw/lv_draw_sw_dither.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/../draw/sw/../../core/lv_obj_pos.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/../draw/sw/../../core/../misc/lv_area.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/../draw/lv_draw_label.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/../draw/../misc/lv_bidi.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/../draw/lv_draw_img.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/../draw/lv_draw_line.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/../draw/lv_draw_triangle.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/../draw/lv_draw_arc.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/../draw/lv_draw_mask.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/../draw/../misc/lv_math.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/../draw/lv_draw_transform.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/../draw/lv_draw_layer.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/../misc/lv_color.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/../misc/lv_area.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/../misc/lv_ll.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/../misc/lv_timer.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/lv_hal_indev.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/../lv_conf_internal.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/lv_hal_tick.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/core/lv_obj.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/core/../lv_conf_internal.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/core/../misc/lv_style.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/core/../misc/lv_types.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/core/../misc/lv_area.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/core/../misc/lv_color.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/core/../misc/lv_assert.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/core/../hal/lv_hal.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/core/lv_obj_tree.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/core/lv_obj_pos.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/core/lv_obj_scroll.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/core/../misc/lv_anim.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/core/lv_obj_style.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/core/../misc/lv_bidi.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/core/lv_obj_style_gen.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/core/lv_obj_draw.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/core/../draw/lv_draw.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/core/lv_obj_class.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/core/lv_event.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/core/lv_group.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/core/../misc/lv_ll.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/core/lv_group.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/core/lv_indev.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/core/lv_obj.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/core/../hal/lv_hal_indev.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/core/lv_refr.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/core/lv_disp.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/core/lv_theme.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/core/../core/lv_obj.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/core/lv_theme.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/font/lv_font.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/font/lv_font_loader.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/font/lv_font_fmt_txt.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/font/lv_font.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/widgets/lv_arc.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/widgets/../lv_conf_internal.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/widgets/../core/lv_obj.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/widgets/lv_btn.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/widgets/lv_img.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/widgets/../misc/lv_fs.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/widgets/../draw/lv_draw.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/widgets/lv_label.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/widgets/../font/lv_font.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/widgets/../font/lv_symbol_def.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/widgets/../misc/lv_txt.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/widgets/lv_line.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/widgets/lv_table.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/widgets/lv_label.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/widgets/lv_checkbox.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/widgets/lv_bar.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/widgets/../misc/lv_anim.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/widgets/lv_btn.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/widgets/lv_slider.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/widgets/lv_bar.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/widgets/lv_btnmatrix.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/widgets/lv_dropdown.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/widgets/../widgets/lv_label.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/widgets/lv_roller.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/widgets/lv_textarea.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/widgets/lv_canvas.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/widgets/../widgets/lv_img.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/widgets/../draw/lv_draw_img.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/widgets/lv_switch.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/draw/lv_draw.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/lv_api_map.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/../lvgl.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/lv_extra.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/layouts/lv_layouts.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/layouts/flex/lv_flex.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/layouts/flex/../../../core/lv_obj.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/layouts/grid/lv_grid.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/layouts/grid/../../../core/lv_obj.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/libs/lv_libs.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/libs/bmp/lv_bmp.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/libs/bmp/../../../lv_conf_internal.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/libs/fsdrv/lv_fsdrv.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/libs/fsdrv/../../../lv_conf_internal.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/libs/png/lv_png.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/libs/png/../../../lv_conf_internal.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/libs/gif/lv_gif.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/libs/gif/../../../lvgl.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/libs/gif/../../../../lvgl.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/libs/qrcode/lv_qrcode.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/libs/qrcode/../../../lvgl.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/libs/sjpg/lv_sjpg.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/libs/freetype/lv_freetype.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/libs/freetype/../../../lvgl.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/libs/rlottie/lv_rlottie.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/libs/rlottie/../../../lvgl.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/libs/ffmpeg/lv_ffmpeg.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/libs/ffmpeg/../../../lvgl.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/others/lv_others.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/others/snapshot/lv_snapshot.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/others/snapshot/../../../lv_conf_internal.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/others/snapshot/../../../core/lv_obj.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/others/monkey/lv_monkey.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/others/monkey/../../../lvgl.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/others/gridnav/lv_gridnav.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/others/gridnav/../../../core/lv_obj.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/others/fragment/lv_fragment.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/others/fragment/../../../lv_conf_internal.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/others/imgfont/lv_imgfont.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/others/imgfont/../../../lvgl.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/others/msg/lv_msg.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/others/msg/../../../core/lv_obj.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/others/ime/lv_ime_pinyin.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/others/ime/../../../lvgl.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/themes/lv_themes.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/themes/default/lv_theme_default.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/themes/default/../../../core/lv_obj.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/themes/mono/lv_theme_mono.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/themes/mono/../../../core/lv_obj.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/themes/basic/lv_theme_basic.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/themes/basic/../../../core/lv_obj.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/widgets/lv_widgets.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/widgets/animimg/lv_animimg.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/widgets/animimg/../../../lvgl.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/widgets/calendar/lv_calendar.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/widgets/calendar/../../../widgets/lv_btnmatrix.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/widgets/calendar/lv_calendar_header_arrow.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/widgets/calendar/../../../core/lv_obj.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/widgets/calendar/lv_calendar_header_dropdown.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/widgets/chart/lv_chart.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/widgets/chart/../../../lvgl.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/widgets/keyboard/lv_keyboard.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/widgets/keyboard/../../../widgets/lv_btnmatrix.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/widgets/list/lv_list.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/widgets/list/../../../core/lv_obj.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/widgets/list/../../layouts/flex/lv_flex.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/widgets/menu/lv_menu.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/widgets/menu/../../../core/lv_obj.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/widgets/msgbox/lv_msgbox.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/widgets/msgbox/../../../lvgl.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/widgets/meter/lv_meter.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/widgets/meter/../../../lvgl.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/widgets/spinbox/lv_spinbox.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/widgets/spinbox/../../../lvgl.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/widgets/spinner/lv_spinner.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/widgets/spinner/../../../lvgl.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/widgets/tabview/lv_tabview.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/widgets/tabview/../../../lvgl.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/widgets/tileview/lv_tileview.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/widgets/tileview/../../../core/lv_obj.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/widgets/win/lv_win.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/widgets/win/../../../lvgl.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/widgets/colorwheel/lv_colorwheel.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/widgets/colorwheel/../../../lvgl.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/widgets/led/lv_led.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/widgets/led/../../../lvgl.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/widgets/imgbtn/lv_imgbtn.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/widgets/imgbtn/../../../lvgl.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/widgets/span/lv_span.h \
+ /mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/widgets/span/../../../lvgl.h
+
+lv_drivers/display/fbdev.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lv_drv_conf.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lv_conf.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/lvgl.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/misc/lv_log.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/misc/../lv_conf_internal.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/misc/../lv_conf_kconfig.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lv_conf.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/misc/lv_types.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/misc/lv_timer.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/misc/../hal/lv_hal_tick.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/misc/../hal/../lv_conf_internal.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/misc/lv_math.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/misc/lv_mem.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/misc/lv_async.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/misc/lv_anim_timeline.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/misc/lv_anim.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/misc/lv_printf.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/lv_hal.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/lv_hal_disp.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/lv_hal.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/../draw/lv_draw.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/../draw/../lv_conf_internal.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/../draw/../misc/lv_style.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/../draw/../misc/../font/lv_font.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/../draw/../misc/../font/../lv_conf_internal.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/../draw/../misc/../font/lv_symbol_def.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/../draw/../misc/../font/../misc/lv_area.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/../draw/../misc/../font/../misc/../lv_conf_internal.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/../draw/../misc/lv_color.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/../draw/../misc/../lv_conf_internal.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/../draw/../misc/lv_assert.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/../draw/../misc/lv_log.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/../draw/../misc/lv_mem.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/../draw/../misc/lv_math.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/../draw/../misc/lv_types.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/../draw/../misc/lv_area.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/../draw/../misc/lv_anim.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/../draw/../misc/lv_txt.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/../draw/../misc/lv_printf.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/../draw/../misc/lv_bidi.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/../draw/../misc/lv_style_gen.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/../draw/../misc/lv_txt.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/../draw/lv_img_decoder.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/../draw/lv_img_buf.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/../draw/../misc/lv_color.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/../draw/../misc/lv_area.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/../draw/../misc/lv_fs.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/../draw/../misc/lv_types.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/../draw/lv_img_cache.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/../draw/lv_draw_rect.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/../draw/sw/lv_draw_sw_gradient.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/../draw/sw/../../misc/lv_color.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/../draw/sw/../../misc/lv_style.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/../draw/sw/lv_draw_sw_dither.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/../draw/sw/../../core/lv_obj_pos.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/../draw/sw/../../core/../misc/lv_area.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/../draw/lv_draw_label.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/../draw/../misc/lv_bidi.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/../draw/lv_draw_img.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/../draw/lv_draw_line.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/../draw/lv_draw_triangle.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/../draw/lv_draw_arc.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/../draw/lv_draw_mask.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/../draw/../misc/lv_math.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/../draw/lv_draw_transform.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/../draw/lv_draw_layer.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/../misc/lv_color.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/../misc/lv_area.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/../misc/lv_ll.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/../misc/lv_timer.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/lv_hal_indev.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/../lv_conf_internal.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/hal/lv_hal_tick.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/core/lv_obj.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/core/../lv_conf_internal.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/core/../misc/lv_style.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/core/../misc/lv_types.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/core/../misc/lv_area.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/core/../misc/lv_color.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/core/../misc/lv_assert.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/core/../hal/lv_hal.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/core/lv_obj_tree.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/core/lv_obj_pos.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/core/lv_obj_scroll.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/core/../misc/lv_anim.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/core/lv_obj_style.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/core/../misc/lv_bidi.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/core/lv_obj_style_gen.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/core/lv_obj_draw.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/core/../draw/lv_draw.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/core/lv_obj_class.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/core/lv_event.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/core/lv_group.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/core/../misc/lv_ll.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/core/lv_group.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/core/lv_indev.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/core/lv_obj.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/core/../hal/lv_hal_indev.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/core/lv_refr.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/core/lv_disp.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/core/lv_theme.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/core/../core/lv_obj.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/core/lv_theme.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/font/lv_font.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/font/lv_font_loader.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/font/lv_font_fmt_txt.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/font/lv_font.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/widgets/lv_arc.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/widgets/../lv_conf_internal.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/widgets/../core/lv_obj.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/widgets/lv_btn.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/widgets/lv_img.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/widgets/../misc/lv_fs.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/widgets/../draw/lv_draw.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/widgets/lv_label.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/widgets/../font/lv_font.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/widgets/../font/lv_symbol_def.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/widgets/../misc/lv_txt.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/widgets/lv_line.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/widgets/lv_table.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/widgets/lv_label.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/widgets/lv_checkbox.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/widgets/lv_bar.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/widgets/../misc/lv_anim.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/widgets/lv_btn.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/widgets/lv_slider.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/widgets/lv_bar.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/widgets/lv_btnmatrix.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/widgets/lv_dropdown.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/widgets/../widgets/lv_label.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/widgets/lv_roller.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/widgets/lv_textarea.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/widgets/lv_canvas.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/widgets/../widgets/lv_img.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/widgets/../draw/lv_draw_img.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/widgets/lv_switch.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/draw/lv_draw.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/lv_api_map.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/../lvgl.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/lv_extra.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/layouts/lv_layouts.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/layouts/flex/lv_flex.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/layouts/flex/../../../core/lv_obj.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/layouts/grid/lv_grid.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/layouts/grid/../../../core/lv_obj.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/libs/lv_libs.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/libs/bmp/lv_bmp.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/libs/bmp/../../../lv_conf_internal.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/libs/fsdrv/lv_fsdrv.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/libs/fsdrv/../../../lv_conf_internal.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/libs/png/lv_png.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/libs/png/../../../lv_conf_internal.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/libs/gif/lv_gif.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/libs/gif/../../../lvgl.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/libs/gif/../../../../lvgl.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/libs/qrcode/lv_qrcode.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/libs/qrcode/../../../lvgl.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/libs/sjpg/lv_sjpg.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/libs/freetype/lv_freetype.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/libs/freetype/../../../lvgl.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/libs/rlottie/lv_rlottie.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/libs/rlottie/../../../lvgl.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/libs/ffmpeg/lv_ffmpeg.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/libs/ffmpeg/../../../lvgl.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/others/lv_others.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/others/snapshot/lv_snapshot.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/others/snapshot/../../../lv_conf_internal.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/others/snapshot/../../../core/lv_obj.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/others/monkey/lv_monkey.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/others/monkey/../../../lvgl.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/others/gridnav/lv_gridnav.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/others/gridnav/../../../core/lv_obj.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/others/fragment/lv_fragment.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/others/fragment/../../../lv_conf_internal.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/others/imgfont/lv_imgfont.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/others/imgfont/../../../lvgl.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/others/msg/lv_msg.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/others/msg/../../../core/lv_obj.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/others/ime/lv_ime_pinyin.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/others/ime/../../../lvgl.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/themes/lv_themes.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/themes/default/lv_theme_default.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/themes/default/../../../core/lv_obj.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/themes/mono/lv_theme_mono.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/themes/mono/../../../core/lv_obj.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/themes/basic/lv_theme_basic.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/themes/basic/../../../core/lv_obj.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/widgets/lv_widgets.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/widgets/animimg/lv_animimg.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/widgets/animimg/../../../lvgl.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/widgets/calendar/lv_calendar.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/widgets/calendar/../../../widgets/lv_btnmatrix.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/widgets/calendar/lv_calendar_header_arrow.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/widgets/calendar/../../../core/lv_obj.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/widgets/calendar/lv_calendar_header_dropdown.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/widgets/chart/lv_chart.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/widgets/chart/../../../lvgl.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/widgets/keyboard/lv_keyboard.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/widgets/keyboard/../../../widgets/lv_btnmatrix.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/widgets/list/lv_list.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/widgets/list/../../../core/lv_obj.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/widgets/list/../../layouts/flex/lv_flex.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/widgets/menu/lv_menu.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/widgets/menu/../../../core/lv_obj.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/widgets/msgbox/lv_msgbox.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/widgets/msgbox/../../../lvgl.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/widgets/meter/lv_meter.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/widgets/meter/../../../lvgl.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/widgets/spinbox/lv_spinbox.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/widgets/spinbox/../../../lvgl.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/widgets/spinner/lv_spinner.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/widgets/spinner/../../../lvgl.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/widgets/tabview/lv_tabview.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/widgets/tabview/../../../lvgl.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/widgets/tileview/lv_tileview.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/widgets/tileview/../../../core/lv_obj.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/widgets/win/lv_win.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/widgets/win/../../../lvgl.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/widgets/colorwheel/lv_colorwheel.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/widgets/colorwheel/../../../lvgl.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/widgets/led/lv_led.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/widgets/led/../../../lvgl.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/widgets/imgbtn/lv_imgbtn.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/widgets/imgbtn/../../../lvgl.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/widgets/span/lv_span.h:
+
+/mnt/hgfs/Kernel-Linked-LVGL-Medical-Registration-Terminal-master/lv_port_linux_v8.2/lvgl/src/extra/widgets/span/../../../lvgl.h:

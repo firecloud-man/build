@@ -1,0 +1,107 @@
+{
+	"kind" : "toolchains",
+	"toolchains" : 
+	[
+		{
+			"compiler" : 
+			{
+				"id" : "GNU",
+				"implicit" : 
+				{
+					"includeDirectories" : 
+					[
+						"/home/hans/arm-linux_gcc-5.4.0/usr/lib/gcc/arm-none-linux-gnueabi/5.4.0/include",
+						"/home/hans/arm-linux_gcc-5.4.0/usr/lib/gcc/arm-none-linux-gnueabi/5.4.0/include-fixed",
+						"/home/hans/arm-linux_gcc-5.4.0/usr/arm-none-linux-gnueabi/include",
+						"/home/hans/arm-linux_gcc-5.4.0/usr/arm-none-linux-gnueabi/sysroot/usr/include"
+					],
+					"linkDirectories" : 
+					[
+						"/home/hans/arm-linux_gcc-5.4.0/usr/lib/gcc/arm-none-linux-gnueabi/5.4.0",
+						"/home/hans/arm-linux_gcc-5.4.0/usr/lib/gcc",
+						"/home/hans/arm-linux_gcc-5.4.0/usr/arm-none-linux-gnueabi/lib",
+						"/home/hans/arm-linux_gcc-5.4.0/usr/arm-none-linux-gnueabi/sysroot/lib",
+						"/home/hans/arm-linux_gcc-5.4.0/usr/arm-none-linux-gnueabi/sysroot/usr/lib"
+					],
+					"linkFrameworkDirectories" : [],
+					"linkLibraries" : 
+					[
+						"gcc",
+						"gcc_s",
+						"c",
+						"gcc",
+						"gcc_s"
+					]
+				},
+				"path" : "/home/hans/arm-linux_gcc-5.4.0/usr/bin/arm-linux-gcc",
+				"version" : "5.4.0"
+			},
+			"language" : "C",
+			"sourceFileExtensions" : 
+			[
+				"c",
+				"m"
+			]
+		},
+		{
+			"compiler" : 
+			{
+				"id" : "GNU",
+				"implicit" : 
+				{
+					"includeDirectories" : 
+					[
+						"/home/hans/arm-linux_gcc-5.4.0/usr/arm-none-linux-gnueabi/include/c++/5.4.0",
+						"/home/hans/arm-linux_gcc-5.4.0/usr/arm-none-linux-gnueabi/include/c++/5.4.0/arm-none-linux-gnueabi",
+						"/home/hans/arm-linux_gcc-5.4.0/usr/arm-none-linux-gnueabi/include/c++/5.4.0/backward",
+						"/home/hans/arm-linux_gcc-5.4.0/usr/lib/gcc/arm-none-linux-gnueabi/5.4.0/include",
+						"/home/hans/arm-linux_gcc-5.4.0/usr/lib/gcc/arm-none-linux-gnueabi/5.4.0/include-fixed",
+						"/home/hans/arm-linux_gcc-5.4.0/usr/arm-none-linux-gnueabi/include",
+						"/home/hans/arm-linux_gcc-5.4.0/usr/arm-none-linux-gnueabi/sysroot/usr/include"
+					],
+					"linkDirectories" : 
+					[
+						"/home/hans/arm-linux_gcc-5.4.0/usr/lib/gcc/arm-none-linux-gnueabi/5.4.0",
+						"/home/hans/arm-linux_gcc-5.4.0/usr/lib/gcc",
+						"/home/hans/arm-linux_gcc-5.4.0/usr/arm-none-linux-gnueabi/lib",
+						"/home/hans/arm-linux_gcc-5.4.0/usr/arm-none-linux-gnueabi/sysroot/lib",
+						"/home/hans/arm-linux_gcc-5.4.0/usr/arm-none-linux-gnueabi/sysroot/usr/lib"
+					],
+					"linkFrameworkDirectories" : [],
+					"linkLibraries" : 
+					[
+						"stdc++",
+						"m",
+						"gcc_s",
+						"gcc",
+						"c",
+						"gcc_s",
+						"gcc"
+					]
+				},
+				"path" : "/home/hans/arm-linux_gcc-5.4.0/usr/bin/arm-linux-g++",
+				"version" : "5.4.0"
+			},
+			"language" : "CXX",
+			"sourceFileExtensions" : 
+			[
+				"C",
+				"M",
+				"c++",
+				"cc",
+				"cpp",
+				"cxx",
+				"mm",
+				"mpp",
+				"CPP",
+				"ixx",
+				"cppm"
+			]
+		}
+	],
+	"version" : 
+	{
+		"major" : 1,
+		"minor" : 0
+	}
+}
